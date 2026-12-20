@@ -105,7 +105,8 @@ camu.html
 
 ## OUTPUT:
 ```
-<img width="1600" height="900" alt="slot" src="https://github.com/user-attachments/assets/02a13da9-e892-40ef-9650-6a17c23e4180" />
+<img width="1600" height="900" alt="slot" src="https://github.com/user-attachments/assets/274e1562-4ccb-4827-9231-18299385a420" />
+
 
 ```
 
