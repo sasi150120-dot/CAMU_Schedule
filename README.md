@@ -105,7 +105,7 @@ camu.html
 
 ## OUTPUT:
 ```
-<img width="1600" height="900" alt="slot" src="https://github.com/user-attachments/assets/274e1562-4ccb-4827-9231-18299385a420" />
+<img width="1827" height="861" alt="Sasikala’s Weekly Slot Timetable" src="https://github.com/user-attachments/assets/45f0cf9f-8b3d-4830-b8a7-af7d5af558f2" />
 
 
 ```
